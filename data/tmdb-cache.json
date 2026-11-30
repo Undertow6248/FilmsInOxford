@@ -3984,5 +3984,162 @@
   ],
   "runtime": 100,
   "lang": "English"
+ },
+ "exact:capture the flag": {
+  "title": "Capture the Flag",
+  "at": 1796026151105
+ },
+ "exact:the grinch gingerbread decorating": {
+  "title": "",
+  "at": 1796026151106
+ },
+ "exact:xmas classic": {
+  "title": "",
+  "at": 1796026151110
+ },
+ "exact:die hard gingerbread decorating": {
+  "title": "",
+  "at": 1796026151129
+ },
+ "exact:the grinch": {
+  "title": "The Grinch",
+  "at": 1796026151189
+ },
+ "exact:die hard": {
+  "title": "Die Hard",
+  "at": 1796026151197
+ },
+ "exact:xmas movie": {
+  "title": "",
+  "at": 1796026151210
+ },
+ "exact:xmas movie screening": {
+  "title": "",
+  "at": 1796026151309
+ },
+ "exact:xmas movie screening the grinch gingerbread decorating": {
+  "title": "",
+  "at": 1796026151393
+ },
+ "exact:xmas movie screening die hard gingerbread decorating": {
+  "title": "",
+  "at": 1796026151396
+ },
+ "Capture the Flag": {
+  "id": 300602,
+  "year": "2015",
+  "release": "2015-08-28",
+  "genres": [
+   "Comedy",
+   "Animation",
+   "Adventure"
+  ],
+  "countries": [
+   "Spain"
+  ],
+  "poster": "/vHzwrSVDnu6Uza6GL0WYzkeXHS1.jpg",
+  "budget": 14000000,
+  "companies": [
+   "4 Cats Pictures",
+   "Telefónica Studios",
+   "Los Rockets La Película",
+   "Ikiru Films",
+   "Lightbox Animation Studios",
+   "Telecinco Cinema"
+  ],
+  "runtime": 94,
+  "lang": "Spanish"
+ },
+ "The Muppet Christmas Carol + Mulled Wine & Festive Cakes": {
+  "id": 10437,
+  "year": "1992",
+  "release": "1992-12-11",
+  "genres": [
+   "Music",
+   "Comedy",
+   "Family"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
+  "budget": 12000000,
+  "companies": [
+   "Walt Disney Pictures",
+   "Jim Henson Productions"
+  ],
+  "runtime": 86,
+  "lang": "English"
+ },
+ "The Grinch + Gingerbread Decorating": {
+  "id": 360920,
+  "year": "2018",
+  "release": "2018-11-08",
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/Al7DMUp8bqUN4JwXVNxfJYyv5cH.jpg",
+  "budget": 75000000,
+  "companies": [
+   "Illumination",
+   "Universal Pictures"
+  ],
+  "runtime": 85,
+  "lang": "English"
+ },
+ "Magellan": {
+  "id": 975335,
+  "year": "2025",
+  "release": "2025-09-10",
+  "genres": [
+   "History",
+   "Adventure",
+   "Drama"
+  ],
+  "countries": [
+   "Philippines",
+   "Portugal",
+   "Spain"
+  ],
+  "poster": "/pmFeUueU7BWLVnHrYI1FD7VnxtH.jpg",
+  "budget": 2340000,
+  "companies": [
+   "Andergraun Films",
+   "Rosa Filmes",
+   "Epicmedia",
+   "Black Cap Pictures",
+   "El Viaje Films",
+   "Volos Films",
+   "Lib Films",
+   "Ten17p"
+  ],
+  "runtime": 160,
+  "lang": "Portuguese"
+ },
+ "Die Hard + Gingerbread Decorating": {
+  "id": 562,
+  "year": "1988",
+  "release": "1988-07-15",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+  "budget": 28000000,
+  "companies": [
+   "Gordon Company",
+   "Silver Pictures",
+   "20th Century Fox"
+  ],
+  "runtime": 132,
+  "lang": "English"
  }
 }
