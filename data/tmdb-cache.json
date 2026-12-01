@@ -1966,7 +1966,15 @@
    "Ireland",
    "Spain"
   ],
-  "poster": "/5fZTa32wRIMFOpiZHiareZDjUIo.jpg",
+  "poster": "/5PmDs2QlPas0xGgxxZM793y0XIP.jpg",
+  "budget": 10000000,
+  "companies": [
+   "Studio Isar Animation",
+   "Telegael",
+   "3 Doubles Producciones",
+   "Studio 100 Film"
+  ],
+  "runtime": 77,
   "lang": "English"
  },
  "I Love Boosters": {
@@ -4140,6 +4148,55 @@
    "20th Century Fox"
   ],
   "runtime": 132,
+  "lang": "English"
+ },
+ "Violent Night 2": {
+  "id": 1078446,
+  "year": "2026",
+  "release": "2026-12-02",
+  "genres": [
+   "Action",
+   "Comedy"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/7HPvgItDw9NgW3iy4tFRRuGNbuN.jpg",
+  "budget": 0,
+  "companies": [
+   "87North Productions",
+   "Universal Pictures"
+  ],
+  "runtime": 110,
+  "lang": "English"
+ },
+ "The Angry Birds Movie 3": {
+  "id": 1300926,
+  "year": "2026",
+  "release": "2026-12-23",
+  "genres": [
+   "Adventure",
+   "Animation",
+   "Comedy"
+  ],
+  "countries": [
+   "Finland",
+   "Japan",
+   "United States"
+  ],
+  "poster": "/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+  "budget": 0,
+  "companies": [
+   "Rovio Animation",
+   "SEGA of America",
+   "Flywheel Media",
+   "One Cool Films",
+   "dentsu",
+   "AB3 Investments",
+   "Prime Focus Studios",
+   "DNEG"
+  ],
+  "runtime": 96,
   "lang": "English"
  }
 }
