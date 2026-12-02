@@ -4242,5 +4242,27 @@
   ],
   "runtime": 96,
   "lang": "English"
+ },
+ "The Drama": {
+  "id": 1325734,
+  "year": "2026",
+  "release": "2026-04-01",
+  "genres": [
+   "Romance",
+   "Comedy",
+   "Drama"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
+  "budget": 28000000,
+  "companies": [
+   "A24",
+   "Square Peg",
+   "Dilemma Films"
+  ],
+  "runtime": 105,
+  "lang": "English"
  }
 }
