@@ -1483,9 +1483,17 @@
   "countries": [
    "Mexico",
    "Spain",
-   "USA"
+   "United States"
   ],
   "poster": "/khBQ6nN5FLfg9XgPXIZDkABJjqo.jpg",
+  "budget": 19000000,
+  "companies": [
+   "Estudios Picasso",
+   "Esperanto Filmoj",
+   "Tequila Gang",
+   "Telecinco"
+  ],
+  "runtime": 118,
   "lang": "Spanish"
  },
  "Scream#1996": {
