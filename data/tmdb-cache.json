@@ -2494,10 +2494,18 @@
    "Adventure"
   ],
   "countries": [
-   "USA",
+   "United States",
    "Germany"
   ],
-  "poster": "/jNcZH8yplxttRlf0wwqfGGMKHxX.jpg",
+  "poster": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+  "budget": 150000000,
+  "companies": [
+   "Lionsgate",
+   "Color Force",
+   "about:blank",
+   "Studio Babelsberg"
+  ],
+  "runtime": 159,
   "lang": "English"
  },
  "Clue": {
