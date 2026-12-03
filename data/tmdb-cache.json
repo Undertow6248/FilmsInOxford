@@ -4272,5 +4272,29 @@
   ],
   "runtime": 105,
   "lang": "English"
+ },
+ "Jumanji: Open World": {
+  "id": 1260649,
+  "year": "2026",
+  "release": "2026-12-23",
+  "genres": [
+   "Adventure",
+   "Comedy",
+   "Fantasy"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
+  "budget": 0,
+  "companies": [
+   "Matt Tolmach Productions",
+   "Seven Bucks Productions",
+   "Columbia Pictures",
+   "The Detective Agency",
+   "TSG Entertainment"
+  ],
+  "runtime": 126,
+  "lang": "English"
  }
 }
