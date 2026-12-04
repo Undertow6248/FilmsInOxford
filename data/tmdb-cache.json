@@ -4366,5 +4366,25 @@
   ],
   "runtime": 132,
   "lang": "English"
+ },
+ "King": {
+  "id": 1145110,
+  "year": "2026",
+  "release": "2026-12-24",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "countries": [
+   "India"
+  ],
+  "poster": "/Aq5J3pzesN7WJLIzEkWD2b4FqV9.jpg",
+  "budget": 0,
+  "companies": [
+   "Red Chillies Entertainment",
+   "Marflix Pictures"
+  ],
+  "runtime": 0,
+  "lang": "Hindi"
  }
 }
