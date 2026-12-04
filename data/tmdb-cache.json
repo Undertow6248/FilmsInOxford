@@ -4304,5 +4304,67 @@
   ],
   "runtime": 126,
   "lang": "English"
+ },
+ "It's a Wonderful Life + Mulled Wine & Festive Cake": {
+  "id": 1585,
+  "year": "1946",
+  "release": "1946-12-20",
+  "genres": [
+   "Drama",
+   "Family",
+   "Fantasy"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
+  "budget": 3180000,
+  "companies": [
+   "Liberty Films"
+  ],
+  "runtime": 131,
+  "lang": "English"
+ },
+ "Stick Man": {
+  "id": 374251,
+  "year": "2015",
+  "release": "2015-12-07",
+  "genres": [
+   "Animation",
+   "Family",
+   "TV Movie"
+  ],
+  "countries": [
+   "UK"
+  ],
+  "poster": "/hChFSATMxo9cDpDGl5iit5dx7yy.jpg",
+  "budget": 0,
+  "companies": [
+   "Magic Light Pictures",
+   "Orange Eyes"
+  ],
+  "runtime": 27,
+  "lang": "English"
+ },
+ "Die Hard": {
+  "id": 562,
+  "year": "1988",
+  "release": "1988-07-15",
+  "genres": [
+   "Action",
+   "Thriller"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+  "budget": 28000000,
+  "companies": [
+   "Gordon Company",
+   "Silver Pictures",
+   "20th Century Fox"
+  ],
+  "runtime": 132,
+  "lang": "English"
  }
 }
