@@ -293,9 +293,17 @@
    "Adventure"
   ],
   "countries": [
-   "USA"
+   "United States"
   ],
   "poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+  "budget": 225000000,
+  "companies": [
+   "Marvel Studios",
+   "Columbia Pictures",
+   "Pascal Pictures",
+   "TSG Entertainment"
+  ],
+  "runtime": 145,
   "lang": "English"
  },
  "De Gaulle: Liberté#2026": {
@@ -4011,7 +4019,7 @@
  },
  "exact:die hard gingerbread decorating": {
   "title": "",
-  "at": 1796631471639
+  "at": 1796631605059
  },
  "exact:capture the flag": {
   "title": "Capture the Flag",
@@ -4019,15 +4027,15 @@
  },
  "exact:xmas classic": {
   "title": "",
-  "at": 1796631471642
+  "at": 1796631605058
  },
  "exact:the grinch gingerbread decorating": {
   "title": "",
-  "at": 1796631471640
+  "at": 1796631605064
  },
  "exact:xmas movie": {
   "title": "",
-  "at": 1796631471785
+  "at": 1796631605117
  },
  "exact:die hard": {
   "title": "Die Hard",
@@ -4039,15 +4047,15 @@
  },
  "exact:xmas movie screening": {
   "title": "",
-  "at": 1796631471884
+  "at": 1796631605170
  },
  "exact:xmas movie screening die hard gingerbread decorating": {
   "title": "",
-  "at": 1796631471983
+  "at": 1796631605236
  },
  "exact:xmas movie screening the grinch gingerbread decorating": {
   "title": "",
-  "at": 1796631472067
+  "at": 1796631605227
  },
  "Capture the Flag": {
   "id": 300602,
