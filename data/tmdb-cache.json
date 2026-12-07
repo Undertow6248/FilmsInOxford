@@ -4415,5 +4415,26 @@
   ],
   "runtime": 114,
   "lang": "English"
+ },
+ "We're Going on a Bear Hunt": {
+  "id": 431591,
+  "year": "2016",
+  "release": "2016-12-24",
+  "genres": [
+   "Animation",
+   "Family",
+   "TV Movie"
+  ],
+  "countries": [
+   "UK"
+  ],
+  "poster": "/vh2ggFtDpYW1zoOx1bfEAuCkiQ0.jpg",
+  "budget": 0,
+  "companies": [
+   "Herrick Entertainment",
+   "Channel 4 Television"
+  ],
+  "runtime": 30,
+  "lang": "English"
  }
 }
