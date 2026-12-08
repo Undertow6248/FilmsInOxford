@@ -225,6 +225,17 @@
    "Spain"
   ],
   "poster": "/AdDxZgNmRYgDuweY8899buyVqlr.jpg",
+  "budget": 0,
+  "companies": [
+   "Mediaset España",
+   "Ikiru Films",
+   "Anangu Grup",
+   "Lightbox Animation Studios",
+   "Telecinco Cinema",
+   "Tadeo Films",
+   "Movistar Plus"
+  ],
+  "runtime": 94,
   "lang": "Spanish"
  },
  "Digger#2026": {
@@ -4435,6 +4446,113 @@
    "Channel 4 Television"
   ],
   "runtime": 30,
+  "lang": "English"
+ },
+ "The Odyssey": {
+  "id": 1368337,
+  "year": "2026",
+  "release": "2026-07-15",
+  "genres": [
+   "Adventure",
+   "Action",
+   "Fantasy"
+  ],
+  "countries": [
+   "UK",
+   "United States"
+  ],
+  "poster": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+  "budget": 250000000,
+  "companies": [
+   "Universal Pictures",
+   "Syncopy"
+  ],
+  "runtime": 173,
+  "lang": "English"
+ },
+ "The Further Mis-Adventures of Cliff Booth": {
+  "id": 1457866,
+  "year": "2026",
+  "release": "2026-11-25",
+  "genres": [
+   "Thriller",
+   "Crime",
+   "Comedy"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+  "budget": 200000000,
+  "companies": [
+   "Netflix",
+   "Plan B Entertainment",
+   "Columbia Pictures"
+  ],
+  "runtime": 141,
+  "lang": "English"
+ },
+ "Project Hail Mary": {
+  "id": 687163,
+  "year": "2026",
+  "release": "2026-03-15",
+  "genres": [
+   "Sci-fi",
+   "Adventure"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
+  "budget": 200000000,
+  "companies": [
+   "Lord Miller",
+   "Amazon MGM Studios",
+   "Pascal Pictures",
+   "Open Invite Entertainment",
+   "Waypoint Entertainment"
+  ],
+  "runtime": 157,
+  "lang": "English"
+ },
+ "RAYE: THIS SYMPHONY MAY CONTAIN HOPE.": {
+  "id": 1832527,
+  "year": "2026",
+  "release": "2026-12-13",
+  "genres": [
+   "Music"
+  ],
+  "countries": [
+   "UK"
+  ],
+  "poster": "/5V5VEgSGH3rg5eMwfNseirCCiZI.jpg",
+  "budget": 0,
+  "companies": [
+   "Aldgate Pictures",
+   "Trafalgar Releasing",
+   "BBC Music"
+  ],
+  "runtime": 131,
+  "lang": "English"
+ },
+ "Taxi Driver": {
+  "id": 103,
+  "year": "1976",
+  "release": "1976-02-09",
+  "genres": [
+   "Crime",
+   "Drama"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/ekstpH614fwDX8DUln1a2Opz0N8.jpg",
+  "budget": 1900000,
+  "companies": [
+   "Bill/Phillips Productions",
+   "Columbia Pictures"
+  ],
+  "runtime": 114,
   "lang": "English"
  }
 }
