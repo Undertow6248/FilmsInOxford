@@ -4576,5 +4576,26 @@
   ],
   "runtime": 114,
   "lang": "English"
+ },
+ "The Debut": {
+  "id": 1391239,
+  "year": "2026",
+  "release": "2026-12-10",
+  "genres": [
+   "Music",
+   "Comedy",
+   "Drama"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/qk8qWJxM9hZSbSjSoEz0LAzcoPb.jpg",
+  "budget": 0,
+  "companies": [
+   "Topic Studios",
+   "Fruit Tree"
+  ],
+  "runtime": 105,
+  "lang": "English"
  }
 }
