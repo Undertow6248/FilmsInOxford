@@ -4448,6 +4448,28 @@
   "runtime": 30,
   "lang": "English"
  },
+ "The Further Mis-Adventures of Cliff Booth": {
+  "id": 1457866,
+  "year": "2026",
+  "release": "2026-11-25",
+  "genres": [
+   "Thriller",
+   "Crime",
+   "Comedy"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+  "budget": 200000000,
+  "companies": [
+   "Netflix",
+   "Plan B Entertainment",
+   "Columbia Pictures"
+  ],
+  "runtime": 141,
+  "lang": "English"
+ },
  "The Odyssey": {
   "id": 1368337,
   "year": "2026",
@@ -4470,27 +4492,27 @@
   "runtime": 173,
   "lang": "English"
  },
- "The Further Mis-Adventures of Cliff Booth": {
-  "id": 1457866,
+ "Godzilla Minus Zero / Minus Color": {
+  "id": 1381071,
   "year": "2026",
-  "release": "2026-11-25",
+  "release": "2026-11-03",
   "genres": [
-   "Thriller",
-   "Crime",
-   "Comedy"
+   "Sci-fi",
+   "Horror",
+   "Action"
   ],
   "countries": [
-   "United States"
+   "Japan"
   ],
-  "poster": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-  "budget": 200000000,
+  "poster": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+  "budget": 15000000,
   "companies": [
-   "Netflix",
-   "Plan B Entertainment",
-   "Columbia Pictures"
+   "TOHO",
+   "Robot Communications",
+   "TOHO Studios"
   ],
-  "runtime": 141,
-  "lang": "English"
+  "runtime": 135,
+  "lang": "Japanese"
  },
  "Project Hail Mary": {
   "id": 687163,
