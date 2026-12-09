@@ -4597,5 +4597,29 @@
   ],
   "runtime": 105,
   "lang": "English"
+ },
+ "Nuisance Bear": {
+  "id": 1595210,
+  "year": "2026",
+  "release": "2026-11-06",
+  "genres": [
+   "Documentary"
+  ],
+  "countries": [
+   "United States",
+   "Canada",
+   "UK"
+  ],
+  "poster": "/bo2HD9KNt9TggBYG23OsopGOjQK.jpg",
+  "budget": 0,
+  "companies": [
+   "Documist",
+   "Rise Films",
+   "A24",
+   "Ninmah Foundation",
+   "The deNovo Initiative"
+  ],
+  "runtime": 89,
+  "lang": "English"
  }
 }
