@@ -4621,5 +4621,25 @@
   ],
   "runtime": 89,
   "lang": "English"
+ },
+ "80th Anniversary": {
+  "id": 1814629,
+  "year": "2026",
+  "release": "2026-11-28",
+  "genres": [
+   "Action",
+   "Drama"
+  ],
+  "countries": [
+   "Japan"
+  ],
+  "poster": "/zkpCreeWP1mqVmdJ0dcG8ibQ49h.jpg",
+  "budget": 0,
+  "companies": [
+   "World Wonder Ring Stardom",
+   "Bushiroad"
+  ],
+  "runtime": 0,
+  "lang": "Japanese"
  }
 }
