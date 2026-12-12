@@ -4684,5 +4684,65 @@
   ],
   "runtime": 96,
   "lang": "English"
+ },
+ "Werwulf": {
+  "id": 1421903,
+  "year": "2026",
+  "release": "2026-12-24",
+  "genres": [
+   "Horror"
+  ],
+  "countries": [
+   "UK",
+   "United States"
+  ],
+  "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+  "budget": 0,
+  "companies": [
+   "Working Title",
+   "Maiden Voyage Pictures",
+   "Focus Features"
+  ],
+  "runtime": 121,
+  "lang": "English"
+ },
+ "The Bridge on the River Kwai": {
+  "id": 826,
+  "year": "1957",
+  "release": "1957-10-11",
+  "genres": [
+   "Drama",
+   "History",
+   "War"
+  ],
+  "countries": [
+   "UK"
+  ],
+  "poster": "/7paXMt2e3Tr5dLmEZOGgFEn2Vo7.jpg",
+  "budget": 2800000,
+  "companies": [
+   "Horizon Pictures"
+  ],
+  "runtime": 162,
+  "lang": "English"
+ },
+ "Power Trip": {
+  "id": 1732420,
+  "year": "2026",
+  "release": "2026-09-24",
+  "genres": [
+   "Thriller"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/eufMSowdDoDw66nnMthlZrcE2np.jpg",
+  "budget": 0,
+  "companies": [
+   "Nebula",
+   "Sub/liminal Productions"
+  ],
+  "runtime": 26,
+  "lang": "English"
  }
 }
