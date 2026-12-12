@@ -4685,6 +4685,50 @@
   "runtime": 96,
   "lang": "English"
  },
+ "Love Actually": {
+  "id": 508,
+  "year": "2003",
+  "release": "2003-09-07",
+  "genres": [
+   "Comedy",
+   "Romance",
+   "Drama"
+  ],
+  "countries": [
+   "France",
+   "UK"
+  ],
+  "poster": "/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg",
+  "budget": 40000000,
+  "companies": [
+   "Working Title",
+   "DNA Films",
+   "StudioCanal"
+  ],
+  "runtime": 135,
+  "lang": "English"
+ },
+ "The Nightmare Before Christmas": {
+  "id": 9479,
+  "year": "1993",
+  "release": "1993-10-09",
+  "genres": [
+   "Fantasy",
+   "Animation",
+   "Family"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/oQffRNjK8e19rF7xVYEN8ew0j7b.jpg",
+  "budget": 18000000,
+  "companies": [
+   "Touchstone Pictures",
+   "Skellington Productions"
+  ],
+  "runtime": 76,
+  "lang": "English"
+ },
  "Werwulf": {
   "id": 1421903,
   "year": "2026",
