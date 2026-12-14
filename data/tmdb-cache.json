@@ -4788,5 +4788,25 @@
   ],
   "runtime": 26,
   "lang": "English"
+ },
+ "The Holdovers": {
+  "id": 840430,
+  "year": "2023",
+  "release": "2023-10-27",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/VHSzNBTwxV8vh7wylo7O9CLdac.jpg",
+  "budget": 13000000,
+  "companies": [
+   "Miramax",
+   "Gran Via Productions"
+  ],
+  "runtime": 133,
+  "lang": "English"
  }
 }
