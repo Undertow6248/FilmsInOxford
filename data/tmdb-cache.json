@@ -4808,5 +4808,49 @@
   ],
   "runtime": 133,
   "lang": "English"
+ },
+ "The Grinch": {
+  "id": 360920,
+  "year": "2018",
+  "release": "2018-11-08",
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Family"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/Al7DMUp8bqUN4JwXVNxfJYyv5cH.jpg",
+  "budget": 75000000,
+  "companies": [
+   "Illumination",
+   "Universal Pictures"
+  ],
+  "runtime": 85,
+  "lang": "English"
+ },
+ "Ink + Q&A with Danny Boyle - Live Broadcast": {
+  "id": 1532610,
+  "year": "2026",
+  "release": "2026-12-10",
+  "genres": [
+   "Drama",
+   "History"
+  ],
+  "countries": [
+   "UK",
+   "United States",
+   "France"
+  ],
+  "poster": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+  "budget": 0,
+  "companies": [
+   "Media Res",
+   "House Productions",
+   "StudioCanal"
+  ],
+  "runtime": 116,
+  "lang": "English"
  }
 }
