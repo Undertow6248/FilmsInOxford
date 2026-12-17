@@ -4873,5 +4873,23 @@
   ],
   "runtime": 101,
   "lang": "English"
+ },
+ "Persona": {
+  "id": 797,
+  "year": "1966",
+  "release": "1966-10-18",
+  "genres": [
+   "Drama"
+  ],
+  "countries": [
+   "Sweden"
+  ],
+  "poster": "/cl0HEZT8UfzLqaMrYTvGNHOfPYj.jpg",
+  "budget": 0,
+  "companies": [
+   "SF Studios"
+  ],
+  "runtime": 85,
+  "lang": "Swedish"
  }
 }
