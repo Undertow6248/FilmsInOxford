@@ -4891,5 +4891,45 @@
   ],
   "runtime": 85,
   "lang": "Swedish"
+ },
+ "Derek vs Derek + Q&A": {
+  "id": 1638280,
+  "year": "2026",
+  "release": "2026-09-18",
+  "genres": [
+   "Documentary"
+  ],
+  "countries": [
+   "UK"
+  ],
+  "poster": "/xAMl5jYNuY482LZxgejyUVXjBM0.jpg",
+  "budget": 0,
+  "companies": [
+   "Damer Films"
+  ],
+  "runtime": 87,
+  "lang": "English"
+ },
+ "Werwulf + Robert Eggers Q&A - Live Broadcast": {
+  "id": 1421903,
+  "year": "2026",
+  "release": "2026-12-24",
+  "genres": [
+   "Horror"
+  ],
+  "countries": [
+   "UK",
+   "United States"
+  ],
+  "poster": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
+  "budget": 25000000,
+  "companies": [
+   "Working Title",
+   "Maiden Voyage Pictures",
+   "Focus Features",
+   "Birch Hill Road Entertainment"
+  ],
+  "runtime": 121,
+  "lang": "English"
  }
 }
