@@ -4931,5 +4931,101 @@
   ],
   "runtime": 121,
   "lang": "English"
+ },
+ "Coward": {
+  "id": 1437981,
+  "year": "2026",
+  "release": "2026-10-21",
+  "genres": [
+   "Drama",
+   "Romance",
+   "War"
+  ],
+  "countries": [
+   "Belgium",
+   "France",
+   "Netherlands"
+  ],
+  "poster": "/jhBDAdVy7qPglzcBsPDMJXQ9Cls.jpg",
+  "budget": 0,
+  "companies": [
+   "The Reunion",
+   "Versus Production",
+   "Topkapi Films",
+   "France 2 Cinéma",
+   "Lumen",
+   "VTM",
+   "RTBF",
+   "Proximus",
+   "BeTV & Orange",
+   "Portobello Pictures",
+   "The Common Humanity Arts Trust"
+  ],
+  "runtime": 127,
+  "lang": "French"
+ },
+ "La Gradiva": {
+  "id": 1154730,
+  "year": "2026",
+  "release": "2026-10-21",
+  "genres": [
+   "Drama"
+  ],
+  "countries": [
+   "France",
+   "Italy"
+  ],
+  "poster": "/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
+  "budget": 0,
+  "companies": [
+   "Les Films du Poisson",
+   "BiBi Film",
+   "ARTE France Cinéma"
+  ],
+  "runtime": 145,
+  "lang": "French"
+ },
+ "Ink": {
+  "id": 1532610,
+  "year": "2026",
+  "release": "2026-12-10",
+  "genres": [
+   "History",
+   "Drama"
+  ],
+  "countries": [
+   "UK",
+   "United States",
+   "France"
+  ],
+  "poster": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+  "budget": 0,
+  "companies": [
+   "Media Res",
+   "House Productions",
+   "StudioCanal"
+  ],
+  "runtime": 116,
+  "lang": "English"
+ },
+ "The Hunger": {
+  "id": 11654,
+  "year": "1983",
+  "release": "1983-04-29",
+  "genres": [
+   "Horror",
+   "Drama"
+  ],
+  "countries": [
+   "UK"
+  ],
+  "poster": "/lFTDtRtK8J55A1LTpwigV7QGQg7.jpg",
+  "budget": 10000000,
+  "companies": [
+   "Metro-Goldwyn-Mayer",
+   "The Richard Shepherd Company"
+  ],
+  "runtime": 97,
+  "lang": "English"
  }
 }
