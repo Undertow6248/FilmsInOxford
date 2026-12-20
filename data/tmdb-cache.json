@@ -5027,5 +5027,94 @@
   ],
   "runtime": 97,
   "lang": "English"
+ },
+ "Focker-In-Law": {
+  "id": 1400336,
+  "year": "2026",
+  "release": "2026-11-21",
+  "genres": [
+   "Comedy",
+   "Romance"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+  "budget": 90000000,
+  "companies": [
+   "Universal Pictures",
+   "Tribeca Productions",
+   "Red Hour",
+   "Delirious Media",
+   "Particular Pictures",
+   "Paramount Pictures"
+  ],
+  "runtime": 105,
+  "lang": "English"
+ },
+ "The Cat In The Hat": {
+  "id": 1117898,
+  "year": "2026",
+  "release": "2026-10-31",
+  "genres": [
+   "Animation",
+   "Fantasy",
+   "Adventure"
+  ],
+  "countries": [
+   "UK",
+   "United States"
+  ],
+  "poster": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+  "budget": 86000000,
+  "companies": [
+   "DNEG",
+   "Dr. Seuss Enterprises",
+   "Warner Bros. Pictures Animation",
+   "A Stern Talking To",
+   "Domain Entertainment"
+  ],
+  "runtime": 108,
+  "lang": "English"
+ },
+ "Zootropolis": {
+  "id": 1084242,
+  "year": "2025",
+  "release": "2025-11-26",
+  "genres": [
+   "Adventure",
+   "Animation",
+   "Comedy"
+  ],
+  "countries": [
+   "United States",
+   "Canada"
+  ],
+  "poster": "/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+  "budget": 150000000,
+  "companies": [
+   "Walt Disney Animation Studios",
+   "Walt Disney Animation Studios"
+  ],
+  "runtime": 108,
+  "lang": "English"
+ },
+ "Once Upon a Time in Harlem": {
+  "id": 1596300,
+  "year": "2026",
+  "release": "2026-10-16",
+  "genres": [
+   "Documentary"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/s0RPxj5uZ13TjTPfJaSebgxtbmF.jpg",
+  "budget": 0,
+  "companies": [
+   "William Greaves Productions"
+  ],
+  "runtime": 100,
+  "lang": "English"
  }
 }
