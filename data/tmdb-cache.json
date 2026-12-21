@@ -5116,5 +5116,56 @@
   ],
   "runtime": 100,
   "lang": "English"
+ },
+ "Marcel the Shell with Shoes On": {
+  "id": 869626,
+  "year": "2022",
+  "release": "2022-06-24",
+  "genres": [
+   "Animation",
+   "Comedy",
+   "Drama"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/jaYmP4Ct8YLnxWAW2oYkUjeXtzm.jpg",
+  "budget": 6000000,
+  "companies": [
+   "Cinereach",
+   "Chiodo Bros. Productions",
+   "You Want I Should",
+   "Human Woman",
+   "Sunbeam TV & Films"
+  ],
+  "runtime": 90,
+  "lang": "English"
+ },
+ "Merry Christmas, Mr. Lawrence": {
+  "id": 11948,
+  "year": "1983",
+  "release": "1983-05-28",
+  "genres": [
+   "Drama",
+   "History",
+   "War"
+  ],
+  "countries": [
+   "Japan",
+   "New Zealand",
+   "UK"
+  ],
+  "poster": "/sKeZzN7sXPLRe5rRlOuoXsh1qPA.jpg",
+  "budget": 0,
+  "companies": [
+   "Recorded Picture Company",
+   "National Film Trustee Company",
+   "Antares-Nova",
+   "Oshima Productions",
+   "Broadbank Investments",
+   "Asahi Broadcasting Corporation"
+  ],
+  "runtime": 124,
+  "lang": "Japanese"
  }
 }
