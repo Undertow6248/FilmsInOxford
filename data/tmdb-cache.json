@@ -5167,5 +5167,28 @@
   ],
   "runtime": 124,
   "lang": "Japanese"
+ },
+ "Ink + Q&A with Danny Boyle + Jack O'Connell - Live Broadcast": {
+  "id": 1532610,
+  "year": "2026",
+  "release": "2026-12-10",
+  "genres": [
+   "History",
+   "Drama"
+  ],
+  "countries": [
+   "UK",
+   "United States",
+   "France"
+  ],
+  "poster": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+  "budget": 12000000,
+  "companies": [
+   "Media Res",
+   "House Productions",
+   "StudioCanal"
+  ],
+  "runtime": 116,
+  "lang": "English"
  }
 }
