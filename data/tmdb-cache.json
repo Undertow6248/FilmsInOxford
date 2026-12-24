@@ -5235,5 +5235,48 @@
   ],
   "runtime": 119,
   "lang": "English"
+ },
+ "Athimanoharam": {
+  "id": 1504729,
+  "year": "2026",
+  "release": "2026-12-24",
+  "genres": [
+   "Crime",
+   "Drama",
+   "Thriller"
+  ],
+  "countries": [
+   "India"
+  ],
+  "poster": "/7pu7DK7X1RxwimDee5dNPB2TMrV.jpg",
+  "budget": 0,
+  "companies": [
+   "Ashiq Usman Productions"
+  ],
+  "runtime": 180,
+  "lang": "Malayalam"
+ },
+ "Artificial + Broadcast Q&A with Andrew Garfield": {
+  "id": 1492198,
+  "year": "2026",
+  "release": "2026-12-25",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "countries": [
+   "Italy",
+   "UK",
+   "United States"
+  ],
+  "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+  "budget": 40000000,
+  "companies": [
+   "Heyday Films",
+   "Jennifer Fox Productions",
+   "Frenesy Film"
+  ],
+  "runtime": 141,
+  "lang": "English"
  }
 }
