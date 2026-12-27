@@ -5278,5 +5278,24 @@
   ],
   "runtime": 141,
   "lang": "English"
+ },
+ "3 Women": {
+  "id": 41662,
+  "year": "1977",
+  "release": "1977-04-29",
+  "genres": [
+   "Drama"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/uL5Yg8MEgHGXymTaJBYXn9g0xsH.jpg",
+  "budget": 1500000,
+  "companies": [
+   "Lion's Gate Films",
+   "20th Century Fox"
+  ],
+  "runtime": 124,
+  "lang": "English"
  }
 }
