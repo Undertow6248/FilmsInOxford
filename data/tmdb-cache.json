@@ -5319,5 +5319,47 @@
   ],
   "runtime": 109,
   "lang": "English"
+ },
+ "Metropolis": {
+  "id": 19,
+  "year": "1927",
+  "release": "1927-01-10",
+  "genres": [
+   "Drama",
+   "Sci-fi"
+  ],
+  "countries": [
+   "Germany"
+  ],
+  "poster": "/kr9wXRN23zLuWJIelahas1mtnYj.jpg",
+  "budget": 5300000,
+  "companies": [
+   "UFA"
+  ],
+  "runtime": 148,
+  "lang": "German"
+ },
+ "Artificial": {
+  "id": 1492198,
+  "year": "2026",
+  "release": "2026-12-25",
+  "genres": [
+   "Drama",
+   "Comedy"
+  ],
+  "countries": [
+   "Italy",
+   "UK",
+   "United States"
+  ],
+  "poster": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+  "budget": 40000000,
+  "companies": [
+   "Heyday Films",
+   "Jennifer Fox Productions",
+   "Frenesy Film"
+  ],
+  "runtime": 141,
+  "lang": "English"
  }
 }
