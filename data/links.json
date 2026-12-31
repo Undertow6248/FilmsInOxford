@@ -285,5 +285,10 @@
  "ocf|Ink": "https://www.oxfordcinema.co.uk/movies/ink-2026",
  "upp|I See Buildings Fall like Lightn": "https://uppcinema.com/show/i-see-buildings-fall-like-lightning/",
  "ocf|NT Live: Hay Fever": "https://www.oxfordcinema.co.uk/movies/national-theatre-live-hay-fever-2027",
- "upp|Metropolis": "https://uppcinema.com/show/metropolis/"
+ "upp|Metropolis": "https://uppcinema.com/show/metropolis/",
+ "cur|Paper Tiger": "https://www.curzon.com/films/paper-tiger/HO00007544/",
+ "cur|Werwulf": "https://www.curzon.com/films/werwulf/HO00007538/",
+ "cur|The Polar Express": "https://www.curzon.com/films/kids-club-the-polar-express/HO00006596/",
+ "cur|The History of ConcreteTBC": "https://www.curzon.com/films/the-history-of-concrete/HO00007549/",
+ "cur|InkTBC": "https://www.curzon.com/films/ink/HO00007550/"
 }

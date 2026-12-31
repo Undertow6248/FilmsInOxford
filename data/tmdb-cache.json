@@ -5361,5 +5361,51 @@
   ],
   "runtime": 141,
   "lang": "English"
+ },
+ "The Polar Express": {
+  "id": 5255,
+  "year": "2004",
+  "release": "2004-11-10",
+  "genres": [
+   "Adventure",
+   "Animation",
+   "Family"
+  ],
+  "countries": [
+   "United States"
+  ],
+  "poster": "/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+  "budget": 165000000,
+  "companies": [
+   "Golden Mean",
+   "Playtone",
+   "ImageMovers",
+   "Castle Rock Entertainment",
+   "Shangri-La Entertainment"
+  ],
+  "runtime": 100,
+  "lang": "English"
+ },
+ "Zootropolis 2": {
+  "id": 1084242,
+  "year": "2025",
+  "release": "2025-11-26",
+  "genres": [
+   "Adventure",
+   "Animation",
+   "Comedy"
+  ],
+  "countries": [
+   "United States",
+   "Canada"
+  ],
+  "poster": "/oJ7g2CifqpStmoYQyaLQgEU32qO.jpg",
+  "budget": 150000000,
+  "companies": [
+   "Walt Disney Animation Studios",
+   "Walt Disney Animation Studios"
+  ],
+  "runtime": 108,
+  "lang": "English"
  }
 }
