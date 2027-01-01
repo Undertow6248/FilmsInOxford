@@ -5407,5 +5407,53 @@
   ],
   "runtime": 108,
   "lang": "English"
+ },
+ "The Smeds and The Smoos": {
+  "id": 1058054,
+  "year": "2023",
+  "release": "2023-02-24",
+  "genres": [
+   "Animation",
+   "Family",
+   "TV Movie"
+  ],
+  "countries": [
+   "Germany",
+   "UK"
+  ],
+  "poster": "/9DBDCnuKzZau2Qbab8vHS2xkvQ6.jpg",
+  "budget": 0,
+  "companies": [
+   "Magic Light Pictures",
+   "Blue-Zoo Animation Studio",
+   "ZDF",
+   "BBC"
+  ],
+  "runtime": 25,
+  "lang": "English"
+ },
+ "Elsinore + Q&A with Andrew Scott - Live Broadcast": {
+  "id": 1599230,
+  "year": "2026",
+  "release": "2026-11-20",
+  "genres": [
+   "Drama"
+  ],
+  "countries": [
+   "Italy",
+   "UK",
+   "United States"
+  ],
+  "poster": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+  "budget": 18500000,
+  "companies": [
+   "Lucky Red",
+   "LD Entertainment",
+   "Magnolia Mae Films",
+   "StudioCanal UK",
+   "Both/And Productions"
+  ],
+  "runtime": 111,
+  "lang": "English"
  }
 }
