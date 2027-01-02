@@ -5455,5 +5455,29 @@
   ],
   "runtime": 111,
   "lang": "English"
+ },
+ "Perfect Blue": {
+  "id": 10494,
+  "year": "1998",
+  "release": "1998-02-28",
+  "genres": [
+   "Animation",
+   "Thriller"
+  ],
+  "countries": [
+   "Japan"
+  ],
+  "poster": "/6WTiOCfDPP8XV4jqfloiVWf7KHq.jpg",
+  "budget": 830442,
+  "companies": [
+   "Madhouse",
+   "Rex Entertainment",
+   "Kotobuki Seihan Printing",
+   "Asahi Broadcasting Corporation",
+   "Fangs",
+   "ONIRO"
+  ],
+  "runtime": 82,
+  "lang": "Japanese"
  }
 }
